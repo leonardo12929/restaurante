@@ -1,0 +1,101 @@
+
+#pedido #fundo {
+    position: absolute;
+    right: 7px;
+    top: -550px;
+
+    height: 890px;
+    width: 1512px;
+}
+
+#pedido #relogio {
+
+    position: absolute;
+
+    top: 358px;
+
+    right: 530px;
+
+    display: flex;
+    gap: 485px;
+
+}
+
+#pedido #relogio img {
+
+    width: 25px;
+
+    height: 25px;
+
+
+}
+#pedido #info1 {
+    display: flex;
+    gap: 190px;   
+    position: absolute;
+    top: 340px;
+    z-index: 10;
+    right: 300px;
+    color: rgb(66, 50, 16);
+}
+
+#pedido #produtos {
+    position: absolute;
+    top: 500px
+}
+
+
+#pedido #endereco {
+    position: absolute;
+     z-index: 100;
+     top: 343px;
+     left: 150px;
+}
+
+#pedido #local {
+    
+    position: absolute;
+
+    top: 358px;
+
+    left: 110px;
+
+    display: flex;
+
+     width: 25px;
+
+    height: 25px;
+    
+
+}
+
+#pedido #partida {
+    background-color: #4e2804;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 10px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+
+    position: absolute;
+    top: 335px;
+    right: 30px;
+    z-index: 100;
+
+    transition: all 0.3s ease;
+
+    animation: aparecer 0.8s ease;
+
+    text-decoration: none ;
+}
+
+#pedido #partida:hover {
+    background-color: #6b3a08;
+    transform: scale(1.08);
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.3);
+}
+

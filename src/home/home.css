@@ -1,0 +1,101 @@
+#home #fundo {
+    width: 1560px;
+    height: 760px;
+
+    position: relative;
+    right: 7px;
+    top: 171px
+    
+
+}
+
+
+#home #cadastrar {
+    z-index: 1000px;
+    position: relative;
+    right: 100px;
+}
+
+#home h1 {
+    color: rgb(118, 4, 4);          /* cor */
+    font-size: 30px;       /* tamanho */
+    font-weight: bold;     /* negrito */
+
+        /* vai para direita */
+    font-family: Verdana, Geneva, Tahoma, sans-serif;    /* fonte */
+}
+
+#home h3 {
+    color: rgba(255, 255, 255, 0.944);          /* cor */
+    font-size: 15px;       /* tamanho */
+    position: relative;
+    top: 20px;
+    right: -10px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;    /* fonte */
+
+   
+}
+
+#home #principal {
+
+   margin-top: -200px;
+}
+
+#home #logo {
+    height: 60px;
+    position: absolute;
+    top: 15px;
+    z-index: 10;
+}
+#home #cabecalho {
+    background-color: rgb(250, 250, 250);
+
+    color: rgb(58, 0, 0);
+    position: relative;
+    top: -590px;
+    padding: 30px;
+
+    text-align: center;
+    border-radius: 40px;
+}
+
+#home #pesquisaHome {
+    position: relative;
+    z-index: 40;
+    right: -100px;
+    top: 30px;
+    border-radius: 49px;
+}
+
+#home #cabecalho a {
+
+    text-decoration: none;
+
+    color: rgb(54, 35, 4);
+
+    font-size: 18px;
+
+    position: relative;
+    right: -650px;
+
+    font-weight: bold;
+}
+
+#home #cabecalho a:hover {
+
+    color: rgb(22, 18, 11);
+
+}
+
+#home #login {
+    left: 500px;
+}
+#home #reserva {
+    left: -430px;
+}
+#home #cardapio {
+    left: -400px;
+}
+#home #pedido {
+    left: -360px;
+}

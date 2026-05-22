@@ -1,0 +1,32 @@
+#cardProduto .card {
+
+    display: flex;
+
+    gap: 20px;
+
+    align-items: center;
+
+    
+
+}
+
+#cardProduto .foto {
+
+    width: 180px;
+
+    border-radius: 10px;
+
+}
+
+#cardProduto .info  {
+
+    display: flex;
+
+    flex-direction: column;
+
+}
+#cardProduto .info input[type="number"]  {
+    position: absolute;
+    right: -70px;
+    width: 34px;
+}

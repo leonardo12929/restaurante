@@ -27,7 +27,7 @@ function Login() {
         try {
 
             const resp = await fetch(
-                "http://localhost:8080/contausuario/login",
+                "https://servidor-usuario.up.railway.app/contausuario/login",
                 {
                     method: "POST",
                     headers: {

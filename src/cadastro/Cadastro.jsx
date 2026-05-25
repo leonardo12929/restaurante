@@ -28,7 +28,7 @@ function Cadastro() {
 
       const cadastrarUsuario = new CadastrarUsuario(nomeUsuario,email,senha);
     try {
-       const resp = await fetch("http://localhost:8080/contausuario/cadastrar", {
+       const resp = await fetch("https://servidor-usuario.up.railway.app/contausuario/cadastrar", {
         method: "POST",
         headers: {
             "Content-Type": "application/json"
